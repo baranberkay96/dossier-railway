@@ -1,10 +1,10 @@
-# Dossier v1 AI Job Search and Resume Tailor: Railway template spec
+# Dossier AI Job Search and Resume Tailor: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Dossier v1 AI Job Search and Resume Tailor** (given name, unchanged; "v1" = upstream major of the pinned 1.10.0) |
+| Name | **Dossier AI Job Search and Resume Tailor** (given name, unchanged; "v1" = upstream major of the pinned 1.10.0) |
 | Description | Track job applications and generate tailored resumes and cover letters. (71 chars, unchanged) |
 | Category | AI/ML |
 | Tags | dossier, job-search, resume, cover-letter, job-tracker, career, ai, self-hosted, postgres, nextjs |
